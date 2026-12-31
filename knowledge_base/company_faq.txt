@@ -1,0 +1,33 @@
+# Company Frequently Asked Questions
+
+## Company Information
+Company Name: TechMart
+Business: Online Electronics Store
+
+TechMart is an online electronics retailer offering smartphones, laptops, headphones, smartwatches, accessories, and other electronic products.
+
+## Payment Methods
+Customers can pay using:
+- Credit cards
+- Debit cards
+- UPI
+- Net banking
+- Cash on Delivery (COD), where available
+
+## Order Tracking
+Customers can track their orders using the tracking link sent to their registered email address after shipment.
+
+Customers can also check their order status through the My Orders section on the TechMart website.
+
+## Customer Support
+Customer support is available Monday to Saturday, 9:00 AM to 6:00 PM.
+
+Customers can contact support through:
+- Email: support@techmart.example
+- Phone: 1800-123-4567
+
+## Product Warranty
+Warranty coverage depends on the product and manufacturer. Customers should check the individual product listing or warranty documentation for exact details.
+
+## Order Cancellation
+Customers can request cancellation before the order is shipped. Once shipped, cancellation may no longer be possible. Customers can follow the return policy instead.

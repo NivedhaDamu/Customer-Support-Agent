@@ -1,0 +1,25 @@
+# TechMart Shipping and Delivery Policy
+
+## Delivery Time
+Standard delivery generally takes 3 to 7 business days after shipment.
+
+Delivery timelines may vary depending on the delivery location and product availability.
+
+## Shipping Charges
+Shipping charges are displayed during checkout before payment confirmation.
+
+Eligible orders may qualify for free shipping.
+
+## Order Tracking
+Once an order is shipped, customers receive a tracking link through their registered email address.
+
+Customers can use this link to check shipment progress.
+
+## Delayed Delivery
+If an order is delayed beyond the estimated delivery date, customers should contact customer support with their order ID.
+
+## International Shipping
+TechMart currently does not provide confirmed international shipping coverage. Customers should contact support for the latest availability.
+
+## Delivery Address
+Customers should verify their delivery address before placing an order. Address changes may not be possible once an order has been shipped.
